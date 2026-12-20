@@ -1,0 +1,8 @@
+*.csv
+*.gz
+*.pq
+*.parquet
+submission-top10.txt
+__pycache__/
+.venv/
+.env
